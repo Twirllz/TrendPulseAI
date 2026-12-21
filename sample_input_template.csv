@@ -1,0 +1,2 @@
+timestamp,topic_id,topic_text,platform,mentions,posts,likes,comments,shares,views,unique_users,sentiment
+2026-08-19 10:00:00,T-001,optional raw text or keywords,ExampleNetwork,120,74,2100,230,410,18000,96,0.35
