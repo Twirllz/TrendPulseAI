@@ -6,7 +6,7 @@ TrendPulse AI is a Python + Streamlit decision-support system that tries to answ
 
 > **Is this topic genuinely becoming contagious, or is it only a short-lived spike — and if it is real, how soon may it break out, how confident are we, why is it happening, where is it spreading, and what should we do next?**
 
-**Team:** Raha, Arshida, Parham  
+**Author:** [Twirllz](https://github.com/Twirllz)  
 **Stack:** Python, Streamlit, scikit-learn, XGBoost, PyTorch GRU, SHAP, Plotly
 
 ---
